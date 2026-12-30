@@ -1,468 +1,310 @@
-# Lokale KI für Webdesignerinnen: Workshop-Material
+# Lokale KI für Webdesignerinnen: Der Test-Tresor
 
-Alles, was du brauchst, um einen Workshop über **lokale KI** durchzuführen oder allein nachzuarbeiten: mit **Jan** als lokaler KI-App und **Obsidian** samt Plug-in **Local LLM Hub** als Notizprogramm, das mit Jan spricht. Kundentexte, Notizen und Entwürfe verlassen dabei den eigenen Laptop nicht.
+Ein Übungs-Tresor für **Obsidian** und **Jan**, mit dem du lokale KI im Alltag einer Webdesignerin ausprobierst: Mails beantworten, Protokolle schreiben, Angebote prüfen, Zahlen auswerten und Verträge verstehen. Das Sprachmodell läuft auf deinem eigenen Laptop. Notizen, Kundentexte und Entwürfe verlassen den Rechner nicht.
 
-Der Workshop richtet sich an Webdesignerinnen und dauert zweieinhalb Stunden (150 Minuten). Er ist als Online-Workshop mit Videotool und Mural gedacht, lässt sich aber auch hybrid oder vor Ort halten.
+Der Tresor gehört zum Workshop „Lokale KI für Webdesignerinnen“ von [Fundament Studio](https://fundament-studio.de) (Sophie Ischenko). Er funktioniert aber genauso gut allein, in deinem eigenen Tempo.
 
-Entstanden bei [Fundament Studio](https://fundament-studio.de) (Sophie Ischenko). Stand: Dezember 2026.
+Alles darin ist **erfunden**: Firmen, Personen, Preise, Termine, Zugangsdaten und Adressen. Die Web-Adressen enden absichtlich auf `.example`, damit sie nirgends hinführen. Du kannst nichts kaputt machen und musst keine echten Kundendaten ins Modell geben, um zu üben.
+
+Stand: Dezember 2026.
 
 ## Inhalt
 
 1. [Auf einen Blick](#auf-einen-blick)
-2. [Wo fange ich an?](#wo-fange-ich-an)
-3. [Der Workshop: Idee und Ablauf](#der-workshop-idee-und-ablauf)
-4. [Aufbau des Repos](#aufbau-des-repos)
-5. [Die Bausteine im Detail](#die-bausteine-im-detail)
-6. [Technische Einrichtung](#technische-einrichtung)
-7. [Vorbereitung und Versand](#vorbereitung-und-versand)
-8. [Material anpassen und neu erzeugen](#material-anpassen-und-neu-erzeugen)
-9. [Datenschutz und Grundregeln](#datenschutz-und-grundregeln)
-10. [Bekannte Grenzen und offene Prüfpunkte](#bekannte-grenzen-und-offene-prüfpunkte)
-11. [Häufige Fragen](#häufige-fragen)
-12. [Lizenz, Feedback, Kontakt](#lizenz-feedback-kontakt)
-13. [Quellen](#quellen)
+2. [Schnellstart](#schnellstart)
+3. [Die Idee: zwei Werkzeuge, dieselben Dateien](#die-idee-zwei-werkzeuge-dieselben-dateien)
+4. [Was im Repo liegt](#was-im-repo-liegt)
+5. [Der Tresor im Detail](#der-tresor-im-detail)
+6. [Die Aufgaben](#die-aufgaben)
+7. [Einrichtung](#einrichtung)
+8. [Der Ordner Jan-Dateien](#der-ordner-jan-dateien)
+9. [Bonus](#bonus)
+10. [Wenn du den Tresor in einem Workshop einsetzt](#wenn-du-den-tresor-in-einem-workshop-einsetzt)
+11. [Datenschutz und Grundregeln](#datenschutz-und-grundregeln)
+12. [Bekannte Grenzen](#bekannte-grenzen)
+13. [Häufige Fragen](#häufige-fragen)
+14. [Lizenz, Feedback, Kontakt](#lizenz-feedback-kontakt)
 
 ## Auf einen Blick
 
 | Frage | Antwort |
 | --- | --- |
-| Worum geht es? | Lokale KI im Arbeitsalltag einer Webdesignerin: Texte, Mails, Protokolle und Notizen mit einem Sprachmodell bearbeiten, das auf dem eigenen Rechner läuft |
-| Für wen? | Moderatorinnen, die den Workshop halten, und Teilnehmerinnen, die das Material allein durcharbeiten |
-| Dauer | 150 Minuten Workshop, plus 30 bis 45 Minuten Vorbereitung für jede Teilnehmerin (vor allem wegen des Modell-Downloads) |
-| Gruppengröße | Geplant für etwa 6 bis 12 Personen |
-| Software | [Jan](https://jan.ai/download) mit dem Modell, das Jan beim ersten Start selbst vorschlägt, [Obsidian](https://obsidian.md/download) ab Version 1.13.0 (Desktop), Plug-in Local LLM Hub, Mural für das gemeinsame Board |
-| Betriebssysteme | macOS und Windows (Linux ist nicht Teil des Materials) |
-| Vorwissen | Keines. Alle Beispiele, Kundinnen und Zahlen sind erfunden |
+| Worum geht es? | Mit einem lokalen Sprachmodell an erfundenen Kundenunterlagen üben und dabei lernen, jede Antwort gegen die Quelle zu prüfen |
+| Was brauche ich? | [Jan](https://jan.ai/download) mit dem Modell, das Jan beim ersten Start selbst vorschlägt, [Obsidian](https://obsidian.md/download) und das Plug-in **Local LLM Hub** |
+| Betriebssysteme | macOS und Windows. Für beide stehen die Terminal-Befehle in der Einrichtung |
+| Wie lange? | Etwa 30 bis 45 Minuten für die Einrichtung, vor allem wegen des Modell-Downloads. Danach dauert jede Aufgabe zwei bis zehn Minuten |
+| Vorwissen | Keines |
 | Sprache | Deutsch |
-| Das Besondere | Alle Aufgaben liegen in einem Übungs-Tresor mit erfundenen Notizen. Niemand muss echte Kundendaten ins Modell geben, um zu üben |
+| Kosten | Keine. Beide Programme und das Modell sind kostenlos |
+| Das Besondere | Fast jede Aufgabe machst du zweimal mit demselben Auftrag, einmal in Obsidian und einmal in Jan. So siehst du selbst, was wo besser klappt |
 
-## Wo fange ich an?
+## Schnellstart
 
-### Ich moderiere den Workshop
+1. Lade die Datei `KI-Workshop-Testtresor.zip` aus diesem Repo herunter und entpacke sie, zum Beispiel auf den Desktop. Du bekommst **einen Ordner** mit dem Namen `KI-Workshop-Testtresor`.
+2. Installiere **Jan**, starte es einmal und lass das vorgeschlagene Modell komplett herunterladen. Stelle eine Testfrage. Kommt eine Antwort, ist Jan bereit.
+3. Installiere **Obsidian**, wähle „Ordner als Tresor öffnen“ und suche genau den Ordner `KI-Workshop-Testtresor` aus.
+4. Öffne in Obsidian die Notiz **00 Start hier** und danach die **00 Stempelkarte**. Dort fängst du an.
 
-1. Lies das Drehbuch: [`docs/ablauf-150-min.md`](docs/ablauf-150-min.md). Es enthält Zeiten, Moderationstexte, Mural-Aufbau, Vorbereitung und eine Checkliste für den Workshop-Tag.
-2. Verschicke die Unterlagen aus [`fuer-teilnehmerinnen/`](fuer-teilnehmerinnen/) einige Tage vorher (siehe [Vorbereitung und Versand](#vorbereitung-und-versand)).
-3. Baue die Mural-Boards aus [`mural-board/`](mural-board/) (siehe dortige [`LIES-MICH.md`](mural-board/LIES-MICH.md)).
-4. Mache einen kompletten Probelauf auf deinem eigenen Rechner. Besonders die Verbindung von Jan und Local LLM Hub und die Tresor-Aufgaben 01, 02, 05 und 08 solltest du selbst durchspielen (siehe [Bekannte Grenzen](#bekannte-grenzen-und-offene-prüfpunkte)).
+Wenn du das Repo stattdessen klonst oder über „Code“ und „Download ZIP“ lädst, öffnest du den Unterordner `KI-Workshop-Testtresor` als Tresor, nicht das ganze Repo.
 
-### Ich nehme teil oder arbeite allein durch
+## Die Idee: zwei Werkzeuge, dieselben Dateien
 
-1. Beginne mit [`fuer-teilnehmerinnen/LIES-MICH.md`](fuer-teilnehmerinnen/LIES-MICH.md). Dort steht, welche Datei wofür da ist.
-2. Folge der Vorbereitung: Arbeitsspeicher herausfinden, Jan installieren, Obsidian installieren, Test-Tresor öffnen.
-3. Öffne im Test-Tresor die Notiz „00 Start hier“ und arbeite die „00 Stempelkarte“ ab. Jede Aufgabe dauert zwei bis zehn Minuten, und du musst nicht alle machen.
-4. Wenn du Obsidian mit Jan verbinden willst, hilft das [Handout](fuer-teilnehmerinnen/Handout-Obsidian-mit-Jan-verbinden.md).
+Du arbeitest mit zwei Programmen nebeneinander:
 
-### Ich möchte nur den Tresor oder den Vault-Starter
+- **Obsidian** ist deine **Mappe**. Hier stehen die Aufgaben, die Anleitungen und ein sauber aufgebauter Beispiel-Vault. Mit dem Plug-in Local LLM Hub chattest du mit Jans Modell und bindest Notizen mit `@` ein.
+- **Jan** ist deine **Werkbank** für ganze Dateien. Dort liegen dieselben Dateien ohne Ordnerstruktur in einem Projekt, und du verweist im Auftrag auf den Dateinamen.
 
-| Was du suchst | Datei |
-| --- | --- |
-| Einen Übungs-Tresor mit erfundenen Notizen und elf Aufgaben | [`testtresor/KI-Workshop-Testtresor.zip`](testtresor/KI-Workshop-Testtresor.zip) |
-| Einen leeren Vault mit Ordnerstruktur, Vorlagen und zehn Slash-Befehlen für dich | [`vault-starter/Mein-Vault-Starter.zip`](vault-starter/Mein-Vault-Starter.zip) |
+Die Anleitung liest du immer in Obsidian. Die Aufgaben 03 bis 10 machst du mit demselben Auftrag in beiden Werkzeugen und trägst deinen Eindruck in die [Auswertung](KI-Workshop-Testtresor/Workshop/Aufgaben/Auswertung%20Jan%20gegen%20Obsidian.md) ein: Wo war das Ergebnis besser, wo schneller, wo lag das Modell grob daneben?
 
-Beide ZIP-Dateien entpackst du und öffnest in Obsidian über „Ordner als Tresor öffnen“.
+Wer nur eines der beiden Werkzeuge zum Laufen bringt, macht die Aufgaben in diesem einen und holt das andere später nach. Der Ausweichplan steht in [Jan einrichten](KI-Workshop-Testtresor/Workshop/Einrichtung/Jan%20einrichten.md).
 
-## Der Workshop: Idee und Ablauf
+Das Leitmotiv der ganzen Übung: **Das Modell formuliert, du urteilst.** Jede Zahl, jeden Termin, jeden Namen und jede Zusage prüfst du gegen die Quelle.
 
-### Einatmen und Ausatmen
-
-Wer nur zuhört, versteht vieles und behält wenig. Wer sofort loslegt, ohne ein Bild im Kopf zu haben, bleibt an Kleinigkeiten hängen. Deshalb wechselt der Workshop zwischen zwei Phasen:
-
-- **Einatmen:** Die Moderatorin gibt ein Bild und einen Gedanken, kurz und mit einem Beispiel, ohne Folienflut. Höchstens 20 Minuten am Stück.
-- **Ausatmen:** Die Teilnehmerinnen bringen das Gelernte nach draußen. Jede arbeitet für sich an ihrem Laptop, danach folgt der Austausch. Die Aufgaben sind alle für Einzelarbeit geschrieben.
-
-### Der Ablauf in der gekürzten Fassung (150 Minuten)
-
-Das ist die Fassung, die im Drehbuch [`docs/ablauf-150-min.md`](docs/ablauf-150-min.md) steht.
-
-| Zeit | Dauer | Phase | Inhalt | Ort |
-| --- | --- | --- | --- | --- |
-| 0:00 | 15 Min. | Ankommen | Check-in, RAM-Abfrage, Setup-Ampel | Mural, Bereich 1 |
-| 0:15 | 15 Min. | Einatmen 1 | Große Reise (ANI, AGI, ASI), lokal statt Cloud, Tokens, Kontext, Modellgröße | Mural, Bereich 2 |
-| 0:30 | 20 Min. | Einatmen 2 | Generativ, Denken, Stufenmodell, RAG, Grenzen lokaler KI | Mural, Bereich 3 |
-| 0:50 | 15 Min. | Ausatmen 1 | RAG-Spiel „Mensch als Suchindex“, gemeinsam | Mural, Bereich 4 |
-| 1:05 | 15 Min. | Einatmen 3 | Jan von innen: Einstellungen und Jan-Modelle | Mural, Bereich 5 |
-| 1:20 | 5 Min. | Pause | Aufstehen, Wasser, Augen weg vom Bildschirm | Timer |
-| 1:25 | 55 Min. | Ausatmen 2 | Gemeinsam live im Test-Tresor: Hub verbinden, Stempelkarte bis Aufgabe 11 | Bildschirm teilen |
-| 2:20 | 10 Min. | Abschluss | Drei Sätze zum Mitnehmen, Ausblick | Mural, Bereich 6 |
-
-Der **Fragen-Parkplatz** bleibt über den ganzen Workshop offen, als eigene Fläche am Board.
-
-### Lange Fassung
-
-Die lange Fassung hat zwölf Bereiche und zusätzliche Übungen (Temperatur-Experiment, „Erklär’s in zwei Sätzen“, Stufen einordnen, Einstellungs-Rallye, Kundendaten-Ampel, Block „Die drei Zutaten“, Arbeitsblatt „Meine konkrete Aufgabe“). Sie liegt als [`docs/ablauf-150-min-lang.md`](docs/ablauf-150-min-lang.md) zum Nachschlagen bei. Die Kartensätze in [`karten/`](karten/) sowie [`docs/mural-inhalte.md`](docs/mural-inhalte.md) und [`docs/mural-bauplan.md`](docs/mural-bauplan.md) gehören zu dieser langen Fassung.
-
-| | Gekürzte Fassung | Lange Fassung |
-| --- | --- | --- |
-| Dauer | 150 Minuten | 150 Minuten |
-| Bereiche im Mural | 6 plus Fragen-Parkplatz | 12 plus Lösungen und Prompt-Sammlung |
-| Praktischer Teil | 55 Minuten gemeinsam live im Test-Tresor | Mehrere kürzere Aufgaben in einzelnen Bereichen |
-| Karten | Nur das RAG-Spiel | Alle Kartensätze |
-| Theorie | Weniger, mit mehr Zeit pro Station | Vollständig |
-| Geeignet für | Gruppen, die viel selbst ausprobieren sollen | Gruppen mit mehr Vorwissen oder mehr Zeit für Theorie |
-
-## Aufbau des Repos
+## Was im Repo liegt
 
 ```
 local-ai-workshop/
-├── README.md                     Diese Datei
-├── docs/                         Texte für die Moderatorin: Drehbuch, Mural-Inhalte, Arbeitsheft als Quelltext
-│   └── hub-test/                 Beispiel-Skills und Workflows zum Ausprobieren im Plug-in
-├── fuer-teilnehmerinnen/         Alles, was an die Teilnehmerinnen geht
-├── testtresor/                   Obsidian-Übungs-Tresor mit erfundenen Notizen (Ordner und ZIP)
-├── vault-starter/                Leerer Vault zum Mitnehmen (Ordner und ZIP)
-├── karten/                       Aufgabenkarten für Mural: PDF, Einzelkarten als PNG, Textlisten, Skripte
-├── mural-board/                  Zwei Boards als PDF für den Mural-Import, dazu Skripte zum Neubauen
-└── werkzeuge/                    md_to_pdf.py: Markdown als PDF im Fundament-Studio-Design
+├── README.md                          Diese Datei
+├── KI-Workshop-Testtresor.zip         Der Tresor als ZIP zum Verteilen
+└── KI-Workshop-Testtresor/            Der Tresor als Ordner (in Obsidian öffnen)
+    ├── 00 Start hier.md               Einstieg
+    ├── Workshop/                      Aufgaben, Einrichtung und Bonus
+    │   ├── Aufgaben/                  Stempelkarte, Aufgaben 01 bis 11, Auswertung
+    │   ├── Einrichtung/               Jan, Local LLM Hub, Projekt-Anweisungen, Slash-Befehle
+    │   └── Bonus/                     Vault aufbauen, Vault Radar, Abnahme-Übung
+    ├── 00 Posteingang/                Verärgerte Kundennachrichten
+    ├── 10 Kunden/                     Drei erfundene Kundenprojekte
+    ├── 30 Wissen/                     Hosting, Barrierefreiheit, Regeln für das Modell
+    ├── 40 Journal/                    Zwei Wochenrückblicke
+    ├── 90 Vorlagen/                   Mail-Ton, Protokoll, Abnahme-Checkliste, Vertragsauszug
+    ├── Jan-Dateien/                   Dieselben 21 Notizen ohne Ordnerstruktur, für Jan
+    └── .obsidian/                     Blendet Jan-Dateien in Obsidian aus
 ```
 
-### Was schicke ich wem?
+Die ZIP-Datei enthält denselben Tresor und ist für alle gedacht, die kein Git benutzen.
 
-| Ordner | Für wen | Inhalt |
-| --- | --- | --- |
-| `fuer-teilnehmerinnen/` | Teilnehmerinnen, vorab per Mail | Vorbereitung, Arbeitsheft, Theorie, Handout, Vault-Starter, Test-Tresor, Bonus-Anleitung |
-| `docs/` | Nur du | Drehbuch, Mural-Inhalte, Bauplan, Prüflisten, Aufgabenkarten mit Lösungen |
-| `karten/` | Nur du, zum Hochladen ins Mural | Einzelkarten, Textlisten, Skripte |
-| `mural-board/` | Nur du | Workshop-Board (für alle) und Moderationsboard (nur für dich) |
-| `testtresor/`, `vault-starter/` | Quelle der ZIP-Dateien | Ordner und ZIP |
-| `werkzeuge/` | Nur du | PDF-Erzeugung |
+## Der Tresor im Detail
 
-## Die Bausteine im Detail
-
-### `docs/`: Texte für die Moderatorin
-
-| Datei | Inhalt | Für wen |
-| --- | --- | --- |
-| [`ablauf-150-min.md`](docs/ablauf-150-min.md) | Gekürztes Drehbuch mit sechs Bereichen, Zeiten, Moderationstexten, Hilfe-Regel, Checkliste für den Workshop-Tag und offenen Fragen | Moderatorin |
-| [`ablauf-150-min-lang.md`](docs/ablauf-150-min-lang.md) | Die lange Fassung mit zwölf Bereichen, zum Nachschlagen | Moderatorin |
-| [`mural-inhalte.md`](docs/mural-inhalte.md) | Texte, Haftnotiz-Vorlagen und Karten für alle zwölf Bereiche der langen Fassung, mit Reise-Karte | Moderatorin |
-| [`mural-bauplan.md`](docs/mural-bauplan.md) | Klickliste, um das Mural Schritt für Schritt nachzubauen | Moderatorin |
-| [`vorbereitung.md`](docs/vorbereitung.md) | Was jede Teilnehmerin vorab einrichtet: Arbeitsspeicher prüfen, Jan, Obsidian, Test-Tresor, Mural-Konto | Teilnehmerinnen |
-| [`arbeitsheft.md`](docs/arbeitsheft.md) und PDF | Vorab-Check, Spickzettel, Arbeitsblatt, Beispieltexte, Obsidian-Aufbau, vier Missionen, Fehlerleitfaden | Teilnehmerinnen |
-| [`theorie-stichpunkte.md`](docs/theorie-stichpunkte.md) | Die Theorie des Workshops in Stichpunkten zum Nachlesen | Teilnehmerinnen |
-| [`theorie-stichpunkte-mit-vertiefung.md`](docs/theorie-stichpunkte-mit-vertiefung.md) und PDF | Dieselben Stichpunkte, pro Abschnitt ergänzt um „Mehr dazu, falls Zeit ist“ | Moderatorin |
-| [`handout-pruefliste.md`](docs/handout-pruefliste.md) | Punkte, die du im Plug-in selbst gegenprüfst, bevor das Handout rausgeht | Moderatorin |
-| [`aufgabenkarten-texte.md`](docs/aufgabenkarten-texte.md) | Texte aller Aufgabenkarten zum Kopieren, mit Lösungen | Moderatorin |
-| [`hub-test-anleitung.md`](docs/hub-test-anleitung.md) und [`hub-test/`](docs/hub-test/) | Testanleitung für Local LLM Hub mit je einem Workflow und Skill für den Test-Tresor sowie einem allgemeinen Workflow und Skill (Textassistent) | Moderatorin |
-
-Die Dateien in `docs/` sind Exporte der Claude Docs. Die Zeichnung der Reise-Karte ist im Markdown nur ein Platzhalter. Sie steht als Bild im Doc und als Formenliste im Bauplan.
-
-### `fuer-teilnehmerinnen/`: Unterlagen zum Verschicken
-
-| Datei | Wofür |
-| --- | --- |
-| `Vorbereitung-Jan-Obsidian-Testtresor.pdf` | Was vor dem Workshop zu tun ist: Jan mit dem vorgeschlagenen Modell, Obsidian, Test-Tresor, Mural-Konto |
-| `Arbeitsheft-Lokale-KI.pdf` | Zum Aufarbeiten und Weiterprobieren: Vorab-Check, Spickzettel, Beispieltexte, Obsidian-Aufbau, vier Missionen, Fehlerleitfaden, Ideen zum Weitermachen |
-| `Theorie-Stichpunkte.pdf` und `.md` | Die Theorie in Stichpunkten, 16 Abschnitte von der großen Reise bis zu den drei Zutaten einer Verbindung |
-| `Handout-Obsidian-mit-Jan-verbinden.pdf` und `.md` | Obsidian und Jan über Local LLM Hub verbinden: Reihenfolge, alle Einstellungen erklärt, Chat mit einer Notiz, Meldungen, wenn es hakt, Schnelltest ohne Obsidian |
-| `Mein-Vault-Starter.zip` | Der eigene Vault zum Mitnehmen (siehe unten) |
-| `KI-Workshop-Testtresor.zip` | Der Übungs-Tresor (siehe unten) |
-| `Bonus-Vault-Radar-einrichten.md` | Optionaler Bonus mit einem zweiten Plug-in (siehe unten) |
-| `LIES-MICH.md` | Übersicht über die Dateien für die Teilnehmerinnen |
-
-### `testtresor/`: der Übungs-Tresor
-
-Der Tresor gehört zu **Studio Wiesenblick**, einer erfundenen Webdesign-Freelancerin. Er enthält 34 Notizen. Alle Firmen, Personen, Preise, Termine, Zugangsdaten und Adressen sind ausgedacht, und die Web-Adressen enden absichtlich auf `.example`, damit sie nirgends hinführen.
+Der Tresor gehört zu **Studio Wiesenblick**, einer erfundenen Webdesign-Freelancerin. Die nummerierten Ordner sind Absicht: So sähe ein gut gepflegter Vault aus. Wie du dir selbst einen baust, zeigt die [Anleitung Vault aufbauen](KI-Workshop-Testtresor/Workshop/Bonus/Anleitung%20Vault%20aufbauen.md).
 
 | Ordner | Inhalt |
 | --- | --- |
-| `Kunden/` | Drei erfundene Kundenprojekte: Bäckerei Sonnenkorn, Praxis Lindenhof und Fahrradwerkstatt Kettenglück, jeweils mit Projektübersicht, Protokollen, Angebot oder Stichpunkten |
-| `Vorlagen/` | Gesprächsprotokoll, Checkliste Website-Abnahme, Mail-Ton |
-| `Wissen/` | Barrierefreiheit Kurzcheck, Hosting-Optionen Überblick |
-| `Journal/` | Zwei Wochenrückblicke |
-| `Regeln/` | „Was nicht ins Modell gehört“ |
-| `Posteingang/` | Verärgerte Kundennachrichten für das Rollenspiel |
-| `Aufgaben/` | Stempelkarte und elf Aufgaben |
-| `Einrichtung/` | Anleitungen: Local LLM Hub einrichten, Slash-Befehle Bibliothek, Vault aufbauen, Bonus Vault Radar |
+| `Workshop/` | Die Stempelkarte mit allen Aufgaben und der Auswertung, die Einrichtungsanleitungen und der Bonus |
+| `00 Posteingang/` | Acht verärgerte Kundennachrichten für das Rollenspiel |
+| `10 Kunden/` | Drei Projekte mit Projektübersicht, Protokollen, Angebot, Zusagen, Zeiterfassung und Wunschliste (siehe unten) |
+| `30 Wissen/` | Eigene Notizen zu Hosting-Optionen und Barrierefreiheit sowie die Regeln „Was nicht ins Modell gehört“ |
+| `40 Journal/` | Wochenrückblicke vom 9. und vom 16. November 2026 |
+| `90 Vorlagen/` | Mail-Ton, Vorlage Gesprächsprotokoll, Checkliste Website-Abnahme, Wartungsvertrag-Auszug |
 
-**Die Aufgaben der Stempelkarte:**
+**Die drei Kundenprojekte:**
 
-| Nr. | Aufgabe | Was du übst |
-| --- | --- | --- |
-| 01 | Hallo Modell | Die Verbindung testen |
-| 02 | Chat mit einer Notiz | Eine Notiz mit `@` einbinden und Aufgaben herausziehen |
-| 03 | Zusammenfassen und nachrechnen | Zusammenfassen und die Zahlen selbst prüfen |
-| 04 | Mail in meinem Ton | Aus Stichpunkten eine Mail machen, mit der Ton-Notiz |
-| 05 | Welcher Stand gilt | Zwei Zusagen vergleichen, Quelle prüfen |
-| 06 | Frage ohne Antwort | Merken, wann das Modell etwas erfindet |
-| 07 | Eigenen Vault aufbauen | Ordner, Vorlagen und Properties für den eigenen Vault |
-| 08 | Meine Slash-Befehle | Drei nützliche Befehle anlegen und benutzen |
-| 09 | Passt das zu meinen Regeln | Das Modell mit mehreren Notizen vergleichen lassen |
-| 10 | Abnahme prüfen | Eine Checkliste auf einen Fall anwenden |
-| 11 | Eigene Aufgabe | Eine echte Aufgabe aus dem Alltag planen |
-
-Alle Aufträge beginnen mit „Antworte auf Deutsch.“ Das ist Absicht (siehe [Technische Einrichtung](#technische-einrichtung)).
-
-**Eingebaute Fallen zum Üben:**
-
-- Die Notiz „Hosting-Zusage Sonnenkorn“ enthält zwei Preise, von denen nur der neuere gilt (Aufgabe 05).
-- Aufgabe 06 stellt eine Frage, auf die der Tresor keine Antwort hat. Hier zeigt sich, ob das Modell etwas erfindet.
-- Die Notiz „Veraergerte Kundennachrichten“ dient als Rollenspiel, bei dem eine heikle Mail beantwortet wird.
-
-### `vault-starter/`: der eigene Vault zum Mitnehmen
-
-Der Starter ist ein leerer Vault, mit dem sich Teilnehmerinnen nach dem Workshop ein eigenes Obsidian für den Studioalltag aufbauen.
-
-| Ordner oder Datei | Inhalt |
+| Kundin oder Kunde | Dateien |
 | --- | --- |
-| `00 Start hier.md` | Einstieg und Überblick |
-| `Anleitung Vault aufbauen.md` | Schritt für Schritt zum eigenen Vault |
-| `Slash-Befehle Bibliothek.md` | Zehn Befehle zum Kopieren: `/antwort`, `/kurz`, `/protokoll`, `/ton`, `/aufgaben`, `/lesbar`, `/pruefen`, `/rueckfragen`, `/titel`, `/anonym` |
-| `00 Posteingang`, `10 Kunden`, `20 Projekte`, `30 Wissen`, `40 Journal`, `99 Archiv` | Ordnerstruktur, jeweils mit einer kurzen Notiz „Über diesen Ordner“ |
-| `90 Vorlagen/` | Sieben Vorlagen: Gesprächsprotokoll, Prompt-Karte, Idee, Entscheidung, Kundenprojekt, Angebot, Wochenrückblick |
+| Bäckerei Sonnenkorn (Frau Vogelsang) | Projektübersicht, Angebot, Hosting-Zusage, Protokoll vom 14.09.2026, Zeiterfassung, Wunschliste |
+| Praxis Lindenhof | Projektübersicht, Protokoll vom 06.10.2026, Telefonat-Mitschrift |
+| Fahrradwerkstatt Kettenglück | Projektübersicht, Stichpunkte für eine Mail |
 
-### `karten/`: Aufgabenkarten für Mural
+**Eine eingebaute Falle zum Üben:** In den Notizen zu Sonnenkorn stehen zwei Hosting-Preise, weil sich etwas geändert hat. Ein gutes Ergebnis nennt den **neueren** Stand und sagt, aus welcher Datei er stammt. Ein schlechtes Ergebnis mischt beide. Genau deshalb prüfen wir Quellen (Aufgabe 04).
 
-Der Workshop findet remote statt, also wird nichts gedruckt. Die Karten gehören als Bilder oder Haftnotizen ins Mural. Das PDF `Workshop-Karten.pdf` ist nur eine Übersicht und für Präsenzvarianten zum Ausschneiden gedacht.
+## Die Aufgaben
 
-| Kartensatz | Dateien in `png/` | Anzahl | Wofür |
+Die [Stempelkarte](KI-Workshop-Testtresor/Workshop/Aufgaben/00%20Stempelkarte.md) führt dich durch alle Aufgaben. Hake sie dort ab. Du musst nicht alle machen.
+
+| Nr. | Wo | Aufgabe | Was du übst |
 | --- | --- | --- | --- |
-| Ampel | `ampel-karte-*`, `ampel-loesung-*`, `ampel-felder` | 8 Karten, 8 Lösungen, 1 Felder-Bild | Kundendaten nach Ampelfarben sortieren (lange Fassung) |
-| Rollenspiel | `rollenspiel-*` | 8 | Szenen mit verärgerten Kundinnen (lange Fassung) |
-| Stufen | `stufen-karte-*`, `stufen-schild-*` | 6 Karten, 5 Schilder | Beispiele den Fähigkeitsstufen zuordnen (lange Fassung) |
-| RAG-Spiel | `rag-*` | 8 | „Mensch als Suchindex“, in beiden Fassungen |
-| Rallye | `rallye-*` | 4 | Einstellungs-Rallye in Jan (lange Fassung) |
-| Missionen | `mission-*` | 8 | Obsidian mit Jan verbinden (lange Fassung) |
-| Arbeitsblatt | `arbeitsblatt-aufgabe` | 1 | „Meine konkrete Aufgabe“ (lange Fassung) |
+| 01 | Jan | Jan-Projekt einrichten | Dateien und feste Regeln in Jan hinterlegen |
+| 02 | Obsidian | Obsidian mit Jan verbinden | Das Plug-in mit Jans Server verbinden |
+| 03 | beides | Eine Frage an eine Datei | Quelle nennen lassen und prüfen |
+| 04 | beides | Welcher Stand gilt | Zwei Zusagen vergleichen, die neuere zählt |
+| 05 | beides | Eine Frage ohne Antwort | Merken, wann das Modell erfindet und wann es ehrlich „weiß ich nicht“ sagt |
+| 06 | beides | Zahlen auswerten | Das Modell rechnen lassen und selbst gegenrechnen |
+| 07 | beides | Aus einer Mitschrift wird ein Protokoll | Langen Rohtext ordnen, Offenes erkennen |
+| 08 | beides | Antwort auf eine verärgerte Kundin | Einen Entwurf in deinem Ton prüfen, besonders auf Zusagen, die es nicht gibt |
+| 09 | beides | Wünsche gegen das Angebot legen | Elf Wünsche sortieren in „im Angebot“, „nicht im Umfang“ und „unklar“ |
+| 10 | beides | Einen Vertragstext verstehen | Einen Auszug in einfacher Sprache erklären lassen, Zahlen und Fristen prüfen |
+| 11 | Obsidian und Jan | Eigener Befehl | Eine echte Aufgabe aus dem Alltag planen und dafür einen eigenen Slash-Befehl oder ein Stichwort anlegen |
+| | | Auswertung Jan gegen Obsidian | Pro Aufgabe festhalten, was wo besser, schneller oder fehlerhafter war |
 
-Insgesamt sind es 57 Einzelkarten. Die Textlisten in `png/texte/` (eine Karte pro Zeile) lassen sich als Haftnotizen einfügen. Ob Mural jede Zeile zu einer eigenen Notiz macht, probierst du vorher aus.
+**Zwei Startpunkte:** Mit 01 richtest du Jan ein, mit 02 verbindest du Obsidian. Die Aufgaben 03 bis 10 machst du zweimal mit demselben Auftrag, in Obsidian mit `@`-Verweis auf die Notiz und in Jan mit Verweis auf den Dateinamen. Nur die Slash-Befehle in Aufgabe 11 gibt es allein in Obsidian.
 
-### `mural-board/`: die zwei Boards
+Am Ende der Stempelkarte stehen **drei Fragen zum Mitnehmen**: Wo hat das Modell etwas Gutes geliefert, das du selbst geprüft hast? Wo hat es etwas erfunden, und woran hast du es gemerkt? Bei welchen Aufgaben war Obsidian besser, bei welchen Jan?
 
-Mural kann aus einem PDF ein neues Mural anlegen (Dialog „Select a PDF“). Daraus entstehen zwei getrennte Murals. Im kostenlosen Tarif sind drei bearbeitbare Murals möglich.
-
-| Board | Wer sieht es | Datei |
-| --- | --- | --- |
-| **Workshop-Board** | Alle Teilnehmerinnen | `Mural-Workshop-Board.pdf` |
-| **Moderationsboard** | Nur du, mit Uhrzeit und Dauer in jeder Kopfzeile | `Moderationsboard-PRIVAT-Zeitplan.pdf` |
-
-Dazu liegen `Mural-Workshop-Testseite-Station-1`, `-2`, `-3` und `-5` als PDF bei, mit denen du vorab testest, wie Mural die Seiten importiert. Das Board trägt nur die **Theorie**. Praktisch arbeitet ihr gemeinsam und live im Test-Tresor, das Board bleibt dabei im Hintergrund. Die Details stehen in [`mural-board/LIES-MICH.md`](mural-board/LIES-MICH.md).
-
-| Datei | Inhalt |
-| --- | --- |
-| `build_board.py` | Baut die Boards |
-| `build_participants.py` | Baut beide Boards und die Testseiten |
-| `theorie_grafik.py` | Bilder und Texte der Theorie-Karten |
-| `gemeinsame-aufgabe-4-rag-spiel.md` | Chat-Texte für das RAG-Spiel |
-| `haftnotizen-theorie.md` | Haftnotiz-Vorlagen für die Theorie |
-
-### `werkzeuge/`: PDFs im Fundament-Studio-Design
-
-`md_to_pdf.py` macht aus einer Markdown-Datei ein PDF im Design von Fundament Studio. Code und lange URLs brechen um. `md_to_pdf_kompakt.py` tut dasselbe mit kleineren Rändern und Schriftgrößen für kompakte Handouts.
-
-## Technische Einrichtung
+## Einrichtung
 
 ### Der Weg vom Modell zur Notiz
 
-Drei Teile arbeiten zusammen:
-
-1. **Jan** lädt ein Sprachmodell und stellt es über einen lokalen Server bereit.
-2. **Obsidian** enthält die Notizen.
-3. **Local LLM Hub** ist das Plug-in, das Obsidian mit dem Server von Jan verbindet.
-
-Alles läuft auf dem eigenen Rechner. Nichts geht ins Internet, solange die Websuche in Jan ausgeschaltet ist.
+Jan lädt das Sprachmodell und stellt es über einen lokalen Server bereit. Obsidian enthält die Notizen. Das Plug-in Local LLM Hub verbindet beides. Nichts davon geht ins Internet, solange du die Websuche in Jan ausgeschaltet lässt.
 
 ### Die Eckdaten
 
 | Einstellung | Wert |
 | --- | --- |
-| Jan, Modell | Das Modell, das Jan beim ersten Start selbst vorschlägt und lädt |
-| Jan, Server | **Local API Server** starten |
+| Modell | Das Modell, das Jan beim ersten Start selbst vorschlägt und lädt |
+| Jan, Server | **Local API Server** starten, Schlüssel `workshop` |
 | Server-Adresse | `http://127.0.0.1:1337` |
-| API-Schlüssel | `workshop` |
 | Plug-in | Local LLM Hub (Autor Takeshi Morita), nicht zu verwechseln mit dem Local LLM Helper |
-| Framework im Plug-in | **LM Studio** (Jan wird im Plug-in nicht genannt, die Option funktioniert laut Beschreibung mit jedem OpenAI-kompatiblen Server) |
-| Obsidian | Version 1.13.0 oder neuer, Desktop |
+| Framework im Plug-in | **LM Studio**. Jan wird im Plug-in nicht genannt, die Option spricht aber mit OpenAI-kompatiblen Servern |
 | Websuche in Jan | Ausschalten |
+| Community-Plug-ins in Obsidian | Den eingeschränkten Modus ausschalten, damit du das Plug-in installieren kannst |
 
-### Warum das Framework „LM Studio“?
+### Die Anleitungen im Tresor
 
-In diesem Workshop kommen Antworten mit dieser Einstellung auf Deutsch. Deshalb steht in den Anleitungen die Option „LM Studio“, auch wenn der Server Jan ist. Ob sie in jeder Plug-in-Version so heißt und so funktioniert, siehst du bei der Prüfung vor dem Workshop (siehe [Bekannte Grenzen](#bekannte-grenzen-und-offene-prüfpunkte)).
+Sie liegen unter [`Workshop/Einrichtung/`](KI-Workshop-Testtresor/Workshop/Einrichtung/):
 
-### Terminal-Test des Servers
+| Datei | Inhalt |
+| --- | --- |
+| [Local LLM Hub einrichten](KI-Workshop-Testtresor/Workshop/Einrichtung/Local%20LLM%20Hub%20einrichten.md) | Erst prüfen, ob Jans Server antwortet (Terminal-Test für Mac und Windows), dann Plug-in installieren, verbinden, Sicherheitseinstellungen, erster Test |
+| [Jan einrichten](KI-Workshop-Testtresor/Workshop/Einrichtung/Jan%20einrichten.md) | Fehlersuche und Hintergrund zum Jan-Projekt, was ein Chunk ist, Ausweichplan ohne Projekt |
+| [Projekt-Anweisungen](KI-Workshop-Testtresor/Workshop/Einrichtung/Projekt-Anweisungen.md) | Der Text für das Anweisungsfeld des Assistenten in Jan, mit Grundregeln und acht Anliegen |
+| [Slash-Befehle Bibliothek](KI-Workshop-Testtresor/Workshop/Einrichtung/Slash-Befehle%20Bibliothek.md) | Zehn Befehle zum Kopieren: `/antwort`, `/kurz`, `/protokoll`, `/ton`, `/aufgaben`, `/lesbar`, `/pruefen`, `/rueckfragen`, `/titel` und `/anonym` |
 
-Bevor die Teilnehmerinnen das Plug-in einrichten, prüfen sie im Terminal, ob der Server antwortet. Die Befehle für macOS und Windows (curl und PowerShell) stehen in der Tresor-Notiz „Local LLM Hub einrichten“ im Ordner `testtresor/KI-Workshop-Testtresor/Einrichtung/`.
+### Der Terminal-Test
 
-### Welches Modell passt zu welchem Arbeitsspeicher?
+Bevor du das Plug-in verbindest, fragst du Jan direkt. Klappt das, ist die Verbindung später nur noch Eintragen.
 
-Die Größe des Arbeitsspeichers (RAM) entscheidet, welche Modelle bequem laufen. Als Faustregel: Die Modelldatei sollte nicht viel mehr als die Hälfte bis zwei Drittel des Arbeitsspeichers belegen. Das sind grobe Anhaltspunkte. Im Workshop nutzen alle das Modell, das Jan selbst vorschlägt, damit niemand im Hub suchen und auswählen muss. Wer wenig Arbeitsspeicher hat, bekommt kürzere und ungenauere Antworten und prüft genauer. Das gehört zur Lektion.
+Mac:
 
-So findest du den Arbeitsspeicher heraus: Auf dem Mac im Apfel-Menü unter „Über diesen Mac“, unter Windows im Task-Manager auf dem Reiter „Leistung“.
+```
+curl http://127.0.0.1:1337/v1/models
+```
 
-### Typische Probleme
+Windows (PowerShell):
+
+```
+Invoke-RestMethod -Uri http://127.0.0.1:1337/v1/models
+```
+
+Die Antwort zeigt den Namen deines Modells. Kommt „Connection refused“, läuft der Server nicht.
+
+### Sicherheitseinstellungen im Plug-in
+
+- **Vault-Werkzeuge** (Notizen lesen, anlegen, ändern) auf **Aus** stellen. Eine mit `@` eingebundene Notiz wird dann direkt mitgeschickt, das Modell muss sie nicht selbst öffnen. Das ist für kleine Modelle am sichersten.
+- **RAG** und Embedding bleiben leer.
+- Es werden keine MCP-Server eingetragen.
+- Die Diagnose-Aufzeichnung (Full request capture) bleibt aus.
+
+### Das Jan-Projekt
+
+Das Projekt in Jan funktioniert ähnlich wie ein Vault: ein Ordner mit Dateien, ein Satz Regeln und für jedes Anliegen ein eigener Chat. Die Dateien sind für alle Chats im Projekt da, und die Regeln stehen einmal im Assistenten statt in jedem Prompt.
+
+Jeder Chat beginnt mit „Anliegen:“ und einem Stichwort. Diese Stichworte kennt der Assistent aus den Projekt-Anweisungen:
+
+| Stichwort | Was der Assistent tut |
+| --- | --- |
+| FRAGE | Beantwortet eine Frage zu einer Datei und nennt die Stelle |
+| ANTWORT | Schreibt eine Antwort auf eine Kundennachricht, höchstens sechs Sätze, zuerst die Lösung, am Ende eine nächste Handlung |
+| PROTOKOLL | Macht aus einer Mitschrift ein Protokoll im Aufbau der Vorlage und sortiert Unentschiedenes unter „offen“ |
+| ABGLEICH | Legt Kundenwünsche neben Projektübersicht und Angebot und sortiert sie |
+| ZAHLEN | Wertet eine Tabelle aus, mit Zwischensummen und Vergleich mit dem Angebot |
+| VERTRAG | Erklärt einen Vertragstext in einfacher Sprache, ohne Rechtsberatung |
+| STAND | Sagt, welcher Stand einer Zusage oder Zahl gilt, mit Datei und Datum |
+| ABNAHME | Erstellt aus der Checkliste eine Prüfliste für das genannte Projekt |
+
+### Wenn etwas hakt
 
 | Was passiert | Was du tust |
 | --- | --- |
-| Das Plug-in findet den Server nicht | Prüfe, ob der Local API Server in Jan läuft. Probiere die Adresse mit und ohne `/v1` am Ende |
+| Das Plug-in findet den Server nicht | Prüfe, ob der Local API Server in Jan läuft. Probiere die Adresse mit `/v1` am Ende: `http://127.0.0.1:1337/v1` |
 | Das Plug-in fragt nach einem Schlüssel | Trage `workshop` ein |
-| Antworten kommen auf Englisch | Beginne den Auftrag mit „Antworte auf Deutsch.“ und prüfe das Framework im Plug-in |
-| Alles ist sehr langsam | Kleineres Modell, kürzere Anweisungen, neuen Chat beginnen, Werkzeuge im Chat ausschalten |
-| Der Chat ist bei einzelnen zu langsam | Ausweichplan: Die Slash-Befehle aus der Bibliothek nutzen |
+| Jan nennt Dateien, die es nicht gibt | Prüfe, ob alle Dateien eingelesen wurden, und nenne im Startsatz den Dateinamen |
+| Jan ignoriert das Stichwort | Anweisungen kürzen und den Startsatz mit „Anliegen:“ beginnen |
+| Antwort auf Englisch oder alles klein geschrieben | Den Standardtext des Assistenten ganz ersetzen. Der erste Absatz der Anweisungen muss stehen |
+| Jan findet eine Datei nicht | Frage: „Zitiere die ersten zwei Sätze aus der Datei <Name>.“ Klappt es nicht, lade die Datei einzeln neu hoch |
+| Sehr langsam, hohe Token-Zahl | Werkzeuge im Chat ausschalten, kleineres Modell wählen, neuen Chat beginnen, Anweisungen kürzen |
+| Antwort bricht ab | Neuen Chat beginnen oder die Kontextgröße in den Modelleinstellungen erhöhen |
+| Das Projekt klappt gar nicht | Dateien direkt im Chat anhängen. Stelle in den Einstellungen den Parse Mode auf „Inline“, falls es ihn bei dir gibt |
 
-Mehr dazu steht im Handout und im Fehlerleitfaden des Arbeitshefts.
+### Welches Modell passt zu welchem Arbeitsspeicher?
 
-### Bonus: Vault Radar
+Der Arbeitsspeicher (RAM) entscheidet, welche Modelle bequem laufen. Als Faustregel gilt: Die Modelldatei sollte nicht viel mehr als die Hälfte bis zwei Drittel des Arbeitsspeichers belegen. Wer wenig Arbeitsspeicher hat, bekommt kürzere und ungenauere Antworten und prüft genauer. Das gehört zur Lektion.
 
-Die Datei [`fuer-teilnehmerinnen/Bonus-Vault-Radar-einrichten.md`](fuer-teilnehmerinnen/Bonus-Vault-Radar-einrichten.md) zeigt, wie das zweite Plug-in **Local LLM Helper** (Autor manimohans) mit Jan als Server arbeitet. **Vault Radar** fasst die zuletzt geänderten Notizen zusammen, jeweils mit Verweis auf die Quelle, damit jede Aussage nachprüfbar bleibt. Dieser Bonus ist für den Workshop nicht nötig und ungetestet.
+Den Arbeitsspeicher findest du auf dem Mac im Apfel-Menü unter „Über diesen Mac“, unter Windows im Task-Manager auf dem Reiter „Leistung“.
 
-## Vorbereitung und Versand
+## Der Ordner Jan-Dateien
 
-### Für dich als Moderatorin
+Der Ordner `Jan-Dateien` enthält **dieselben 21 Notizen** wie die nummerierten Ordner, aber alle in einem Ordner ohne Struktur. Genau so lädst du sie in Aufgabe 01 in Jan hoch. In Obsidian ist der Ordner ausgeblendet (die Einstellung steht in `.obsidian/app.json`), er ist nur für Jan.
 
-1. Mural bauen (zwei Boards importieren, echte Bereiche und Haftzettel anlegen). Zeiten in die Bereichsüberschriften schreiben.
-2. Die RAM-Abfrage zeigt dir, wer mit wenig Arbeitsspeicher arbeitet. Diesen Teilnehmerinnen sagst du vorab, dass ein kleineres Modell kürzere und ungenauere Antworten liefert.
-3. Videotool testen: Bildschirm teilen, Mural-Link im Chat. Eine zweite Person für Einzelhilfen ist Gold wert.
-4. Probelauf auf deinem Rechner: Server in Jan starten, Terminal-Befehle ausführen, Local LLM Hub einrichten, zwei Aufgaben der Stempelkarte und einen eigenen Prompt ausprobieren. Teste dabei auch, ob die Adresse mit oder ohne `/v1` eingetragen werden muss und ob die Antworten auf Deutsch kommen. Wenn möglich, teste die PowerShell-Befehle zusätzlich auf einem Windows-Rechner.
-5. Test-Tresor und Workshop-Dokument als Download bereitlegen.
-6. Für das RAG-Spiel drei Teilnehmerinnen vorab im privaten Chat fragen und die Chat-Texte bereithalten.
+| Herkunft | Anzahl Notizen |
+| --- | --- |
+| `00 Posteingang` | 1 |
+| `10 Kunden` | 11 |
+| `30 Wissen` | 3 |
+| `40 Journal` | 2 |
+| `90 Vorlagen` | 4 |
 
-### Für die Teilnehmerinnen (einige Tage vorher)
+Inhaltlich sind es dieselben Notizen. Nur die Obsidian-Verweise (`[[...]]`) sind durch einfache Namen ersetzt, weil Jan sie nicht auflöst.
 
-Schicke die Dateien aus `fuer-teilnehmerinnen/` und bitte um Folgendes:
+**Wenn du eine Notiz im Tresor änderst, ändere die Kopie in `Jan-Dateien` mit.** Sonst arbeiten Obsidian und Jan mit verschiedenen Ständen. Danach ersetzt du auch die ZIP-Datei.
 
-- Den Arbeitsspeicher nachsehen und am Anfang des Workshops nennen.
-- Jan installieren, einmal starten und das vorgeschlagene Modell komplett laden lassen. Eine Testfrage stellen und die Websuche ausschalten.
-- Obsidian installieren.
-- Den Test-Tresor entpacken und in Obsidian öffnen. Dabei **keine** Community-Plug-ins einschalten, das Plug-in richtet ihr gemeinsam im Workshop ein.
-- Ein kostenloses Mural-Konto anlegen. Im kostenlosen Tarif dürfen Besucherinnen, die nur über den Link kommen, ausschließlich zuschauen. Zum Mitschreiben braucht jede ein Konto.
-- Laptop und Ladegerät mitbringen.
+## Bonus
 
-Den Link zum Mural schickst du separat, erst wenn alle ein Konto haben.
+Im Ordner [`Workshop/Bonus/`](KI-Workshop-Testtresor/Workshop/Bonus/) liegen drei Extras für später:
 
-### Checkliste für den Workshop-Tag
+| Datei | Inhalt |
+| --- | --- |
+| Anleitung Vault aufbauen | Schritt für Schritt zum eigenen Vault mit Ordnerstruktur, Vorlagen und Properties |
+| Bonus Vault Radar einrichten | Das zweite Plug-in **Local LLM Helper** (Autor manimohans) mit Jan als Server. Vault Radar fasst die zuletzt geänderten Notizen zusammen, jeweils mit Verweis auf die Quelle |
+| Abnahme pruefen und Regeln abgleichen | Das Modell wendet eine Checkliste auf einen Fall an und gleicht eine Zusage mit deinen Regeln ab. Du prüfst, was es nicht wissen kann |
 
-Die vollständige Checkliste steht im Drehbuch ([`docs/ablauf-150-min.md`](docs/ablauf-150-min.md)). Wichtigste Punkte: Hilfe-Regel zu Beginn sagen, Datenschutzregel für Mural nennen, Parkplatz für Fragen offen halten, nach jedem Einatmen die Zeit einhalten und für die Gelben und Roten in der Setup-Ampel einen Plan B bereithalten (zuschauen, mitprobieren, Probleme in der Pause oder danach klären).
+## Wenn du den Tresor in einem Workshop einsetzt
 
-## Material anpassen und neu erzeugen
+Dieses Repo enthält den Tresor mit allen Aufgaben. Folien, Drehbuch und Boards gehören nicht dazu. Für die Durchführung hat sich dieser Ablauf bewährt:
 
-### Überblick über die Werkzeuge
-
-| Was | Skript | Braucht |
-| --- | --- | --- |
-| Karten-PDF | `karten/make_cards.py` | Python, `reportlab` |
-| Einzelkarten und Textlisten | `karten/export_png.py` | Python, `reportlab`, Pillow und `pdftoppm` (Poppler) |
-| Mural-Boards und Testseiten | `mural-board/build_participants.py` | Python, `playwright` mit Chromium |
-| PDF aus Markdown | `werkzeuge/md_to_pdf.py` | Python, `markdown`, `playwright` mit Chromium |
-
-### Karten neu erzeugen
-
-Du kannst die Texte der Karten in `karten/make_cards.py` anpassen, das PDF neu bauen und daraus die Einzelkarten und Textlisten erzeugen:
-
-```
-cd karten
-python3 -m pip install -r requirements.txt pillow
-python3 make_cards.py Workshop-Karten.pdf
-python3 export_png.py Workshop-Karten.pdf png
-```
-
-Das Skript sucht gängige Schriften mit Umlauten auf Linux, macOS und Windows und nutzt sonst Helvetica.
-
-### Mural-Boards neu bauen
-
-```
-cd mural-board
-python3 -m pip install playwright
-playwright install chromium
-python3 build_participants.py ausgabeordner
-```
-
-Das Skript baut beide Boards und die Testseiten. Die Bilder und Texte der Theorie-Karten stehen in `theorie_grafik.py` und in `build_participants.py`.
-
-### PDFs aus Markdown erzeugen
-
-Einmalig:
-
-```
-pip install markdown playwright
-playwright install chromium
-```
-
-Aufruf aus einem Ordner, in dem `fonts/` mit `almodakarme-regular.otf` und `MerriweatherSans.ttf` liegt (ohne die Schriften nimmt das Skript eine Standardschrift):
-
-```
-python3 werkzeuge/md_to_pdf.py docs/arbeitsheft.md
-```
-
-Das PDF entsteht neben der Markdown-Datei. Die Schriften liegen nicht im Repo.
-
-### Tresor oder Vault-Starter ändern
-
-Ändere die Notizen im Ordner `testtresor/KI-Workshop-Testtresor/` oder `vault-starter/Mein-Vault-Starter/` und packe den Ordner danach wieder als ZIP. Die Kopien in `fuer-teilnehmerinnen/` musst du dann ebenfalls ersetzen, sonst verschickst du die alte Fassung.
+1. **Vorab verschicken:** das ZIP des Tresors und eine kurze Anleitung zu Jan und Obsidian. Bitte alle, vorher ihren Arbeitsspeicher nachzusehen, Jan mit dem vorgeschlagenen Modell zu laden und die Websuche auszuschalten.
+2. **Plug-in gemeinsam einrichten:** Local LLM Hub installiert ihr zusammen. Dann bleiben für jede Teilnehmerin nur noch Server einschalten, Adresse eintragen und der Terminal-Test.
+3. **Aufgaben live durchgehen:** Aufgabe 01 und 02 gemeinsam, danach die Aufgaben 03 bis 10 im Wechsel. Zeige bei jeder Aufgabe beide Werkzeuge und lass die Teilnehmerinnen ihren Eindruck in die Auswertung eintragen.
+4. **Probelauf:** Spiel vorher alles selbst durch, besonders die Verbindung von Jan und Local LLM Hub sowie die Aufgaben 01, 02, 04 und 08.
 
 ## Datenschutz und Grundregeln
 
-- **Lokal heißt: auf dem Laptop.** Die Modelle laufen in Jan auf dem eigenen Rechner. Schalte die Websuche und MCP-Server in Jan aus, damit im Workshop nichts nach draußen geht.
-- **Mural läuft in der Cloud.** Das passt nur zum Thema „lokal“, wenn du es offen sagst und eine Regel setzt: In Mural landet nur Erfundenes oder Allgemeines. Keine Antworten aus Jan mit echten Kundendaten, keine Screenshots mit Namen, keine Zugänge. Die Ergebnisse der Übungen bleiben auf den Laptops. In Mural stehen nur Beobachtungen wie „Bei Temperatur 1 klang die Mail blumiger“.
-- **Nur erfundene Daten im Tresor.** Lege in deinen echten Vault keine Zugangsdaten, Passwörter oder Daten von Endkundinnen, bevor du die Regeln im Tresor („Was nicht ins Modell gehört“) durchgegangen bist.
-- **Keine Agenten mit Kundendaten.** Agentische KI, die selbst Werkzeuge auswählt und ausführt, ist auf einem Laptop mit Kundendaten ein reales Risiko. Das Material zeigt deshalb nur Assistenten ohne Werkzeugzugriff und behandelt Agenten als Warnschild.
-- **Wegwerf-Adresse für Mural:** Wer nicht möchte, dass der eigene Name in fremden Adressbüchern landet, kann sich mit einer separaten E-Mail-Adresse bei Mural anmelden.
-- **Prüfen bleibt Pflicht.** Das Modell formuliert, du urteilst. Jede Zahl, jeden Termin, jeden Namen und jede Zusage in einer Antwort prüfst du gegen die Quelle.
+- **Lokal heißt: auf dem Laptop.** Die Modelle laufen in Jan auf deinem Rechner. Schalte die Websuche und MCP-Server in Jan aus.
+- **Nur erfundene Daten im Tresor.** Lege in dein echtes Projekt keine Zugangsdaten, Passwörter oder Daten von Endkundinnen. Die Regeln dazu stehen in der Notiz [Was nicht ins Modell gehoert](KI-Workshop-Testtresor/30%20Wissen/Was%20nicht%20ins%20Modell%20gehoert.md).
+- **Vault-Werkzeuge bleiben aus.** Das Plug-in kann dem Modell Werkzeuge für den Vault freigeben. Auf einem Laptop mit Kundendaten ist das ein echtes Risiko.
+- **Prüfen bleibt Pflicht.** Das Modell formuliert, du urteilst. Nenne in jedem Auftrag die Quelle und prüfe sie.
+- **Ein Chat pro Anliegen.** Das hält den Verlauf kurz, spart Tokens und Zeit, und das Modell vermischt nichts.
 
-## Bekannte Grenzen und offene Prüfpunkte
+## Bekannte Grenzen
 
-Das Material ist **nicht vollständig gegen die echte Software getestet**. Die Anleitungen stützen sich teils auf die Beschreibungen der Programme und nicht auf einen Durchlauf in der Oberfläche. Bitte vor dem Workshop selbst prüfen:
+Die Namen von Menüs und Feldern können in deiner Version von Jan, Obsidian oder dem Plug-in anders lauten. Prüfe besonders diese Stellen:
 
 | Was | Wo es auftaucht |
 | --- | --- |
-| Terminal-Befehle (curl und PowerShell) gegen einen laufenden Jan-Server | Tresor-Notiz „Local LLM Hub einrichten“ |
-| Verbindung von Jan und Local LLM Hub über die Option „LM Studio“: kommen die Antworten auf Deutsch, mit oder ohne `/v1`, welche Namen haben Felder und Knöpfe in deiner Plug-in-Version | Handout, Tresor-Notiz, Missionskarten |
-| Fragt das Plug-in nach einem Schlüssel, und funktioniert `workshop`? | Handout |
-| Heißt die Befehlspalette unter Windows Strg+P? | Handout, Hub-Test |
-| Namen und Orte der Workflow- und Prompt-Funktionen im Plug-in | Slash-Befehle, Aufgabe 08, `docs/hub-test/` |
-| Läuft Aufgabe 02 (Protokoll Sonnenkorn, vier Aufgaben) mit dem kleinen Modell, und wie lange dauert sie? | Tresor, Stempelkarte |
-| RAM-Richtwerte für die Modellgröße | Arbeitsheft, Drehbuch |
-| Brauchbares Deutsch des gewählten Modells | Alle Aufgaben |
-| Namen und Orte der Mural-Werkzeuge (Privater Modus, Abstimmung, Smart planner, Outline), ob die Abstimmung anonym einstellbar ist | Drehbuch, Bauplan |
-| Ob Mural das große Board-PDF in einem Rutsch importiert oder ob du die Testseiten einzeln importieren musst | `mural-board/LIES-MICH.md` |
-| Ob Mural beim Einfügen einer Textliste jede Zeile zu einer eigenen Haftnotiz macht | `karten/png/texte/` |
-| Bonus Vault Radar mit dem Local LLM Helper und Jan | Bonus-Anleitung |
+| Terminal-Befehle (curl und PowerShell) gegen einen laufenden Jan-Server | Local LLM Hub einrichten |
+| Verbindung über die Option „LM Studio“: kommen die Antworten auf Deutsch, mit oder ohne `/v1` in der Adresse | Local LLM Hub einrichten, Aufgabe 02 |
+| Ob das Plug-in bei lokalen Modellen die Vault-Werkzeuge trotzdem erzwingt | Local LLM Hub einrichten |
+| Menünamen von Jans Projekt-Funktion, Parse Mode und Kontextgröße | Jan einrichten, Aufgabe 01 |
+| Ob Vault Radar mit dem Local LLM Helper und Jan läuft | Bonus |
+| Ob das gewählte Modell brauchbares Deutsch schreibt | Alle Aufgaben |
 
-Zusätzlich gilt:
-
-- Das **Stufenmodell der Fähigkeiten** (Textgenerator, Denkmodell, Modell mit Wissen, Modell mit Werkzeugen) ist ein Lehrmodell der Autorin und kein offizieller Standard.
-- Die Begriffe **ANI, AGI und ASI** sind gängig, ihre Definitionen sind unter Fachleuten umstritten.
-- `docs/mural-inhalte.md` und `docs/mural-bauplan.md` beschreiben noch die lange Fassung mit zwölf Bereichen.
-- Im Mural-Free-Tarif dürfen Besucherinnen nur ansehen, alle brauchen ein Mitgliedskonto.
-
-Wenn dir beim Durchspielen etwas auffällt, trage es in die Prüfliste [`docs/handout-pruefliste.md`](docs/handout-pruefliste.md) ein und passe Handout, Missionskarten und die Tresor-Notiz an.
+Zu Jans Projekten gilt außerdem: Jan zerlegt jede hochgeladene Datei in kleine Textstücke (Chunks) und gibt dem Modell nur die passendsten. Das Modell sieht also nie die ganze Datei. Deshalb übersieht es manchmal Dinge, und bei „Fasse alles zusammen“ oder „Summiere alle Zeilen“ kann die Antwort lückenhaft werden. Nenne darum in jedem Startsatz den **Dateinamen** und prüfe jede Quelle.
 
 ## Häufige Fragen
 
 **Brauche ich ein Konto bei einem KI-Anbieter?**
-Nein. Jan und Obsidian laufen auf dem eigenen Rechner. Für das gemeinsame Board brauchst du ein kostenloses Konto bei Mural.
+Nein. Jan und Obsidian laufen auf deinem Rechner.
 
-**Funktioniert das auch ohne Mural?**
-Ja. Das Board trägt nur die Theorie. Du kannst sie mit den Karten und dem Drehbuch auch auf einer anderen Whiteboard-Fläche zeigen oder den Test-Tresor allein durcharbeiten.
+**Muss ich beide Werkzeuge nutzen?**
+Nein. Wenn nur eines läuft, machst du die Aufgaben in diesem einen. Den Vergleich in der Auswertung holst du später nach.
 
-**Kann ich das Material auch vor Ort einsetzen?**
-Ja. Die PDF-Übersicht `karten/Workshop-Karten.pdf` ist für den Ausdruck zum Ausschneiden gedacht. Das Drehbuch ist für einen Online-Workshop geschrieben, die Zeiten gelten aber auch vor Ort.
+**Warum steht im Plug-in „LM Studio“, obwohl ich Jan nutze?**
+Das Plug-in kennt Jan nicht namentlich. Die Option „LM Studio“ spricht mit OpenAI-kompatiblen Servern, und Jans Server ist einer.
+
+**Warum liegen die Notizen zweimal im Tresor?**
+Obsidian arbeitet mit geordneten Ordnern und Verweisen, Jan mit einem Projekt aus losen Dateien. Der Ordner `Jan-Dateien` ist die Fassung für Jan und in Obsidian ausgeblendet.
+
+**Wo ist die Falle?**
+In Aufgabe 04. In den Notizen zu Sonnenkorn stehen zwei Hosting-Preise, und nur der neuere gilt.
+
+**Kann ich den Tresor für mein eigenes Studio abwandeln?**
+Ja. Tausche die erfundenen Notizen gegen eigene aus. In dein echtes Projekt gehören keine Zugangsdaten und keine Daten von Endkundinnen.
 
 **Läuft das mit wenig Arbeitsspeicher?**
-Mit kleinen Modellen ja, die Antworten sind aber kürzer und ungenauer. Das Material macht daraus eine Lektion: Wer wenig Arbeitsspeicher hat, prüft genauer.
-
-**Kann ich die Tresor-Aufgaben ohne Workshop machen?**
-Ja. Die Stempelkarte ist so geschrieben, dass du die Aufgaben nacheinander allein löst.
-
-**Was ist der Unterschied zwischen Test-Tresor und Vault-Starter?**
-Der Test-Tresor ist ein gefüllter Tresor zum Üben, mit erfundenen Kundinnen und elf Aufgaben. Der Vault-Starter ist ein leerer Rahmen für den eigenen Arbeitsalltag, mit Ordnern, Vorlagen und Slash-Befehlen.
-
-**Warum arbeiten alle einzeln und nicht zu zweit?**
-Alle Aufgaben sind für Einzelarbeit geschrieben, damit jede im eigenen Tempo und an ihrem eigenen Rechner arbeitet. Der Austausch passiert danach per Haftnotiz im Mural und im Gespräch.
+Mit kleinen Modellen ja, die Antworten sind aber kürzer und ungenauer. Kürze die Anweisungen und beginne für jedes Anliegen einen neuen Chat.
 
 ## Lizenz, Feedback, Kontakt
 
-**Lizenz:** Noch nicht festgelegt. Ohne Lizenzdatei gilt standardmäßig, dass alle Rechte bei der Urheberin bleiben. Bevor das Repo öffentlich wird, solltest du entscheiden, unter welcher Lizenz Texte und Skripte stehen sollen (zum Beispiel eine Creative-Commons-Lizenz für die Texte und eine freie Softwarelizenz für die Skripte), und eine `LICENSE`-Datei ergänzen.
+**Lizenz:** Das Repo enthält noch keine Lizenzdatei. Ohne Lizenz bleiben alle Rechte bei der Urheberin. Wenn andere das Material nutzen und anpassen dürfen sollen, ergänze eine `LICENSE`-Datei.
 
-**Feedback:** Das Material ist in einer ersten Fassung entstanden und wird besser, wenn damit gearbeitet wird. Wenn etwas nicht so funktioniert, wie es beschrieben ist, oder ein Menü anders heißt, melde es als Issue in diesem Repo oder schreibe direkt.
+**Feedback:** Wenn etwas nicht so funktioniert, wie es beschrieben ist, oder ein Menü anders heißt, melde es als Issue in diesem Repo oder schreibe direkt.
 
 **Kontakt:** Sophie Ischenko, Fundament Studio, [fundament-studio.de](https://fundament-studio.de), sophie@fundament-studio.de
-
-## Quellen
-
-- [Jan: Modelle von Menlo Research](https://www.jan.ai/research)
-- [Jan-v3.5-4B](https://www.jan.ai/research/jan-v3-5-4b)
-- [Jan-v3-4B-base-instruct auf Hugging Face](https://huggingface.co/janhq/Jan-v3-4B-base-instruct)
-- [Jan-Dokumentation: Quickstart](https://docs.jan.ai/desktop/quickstart)
-- [Obsidian: Local LLM Hub](https://community.obsidian.md/plugins/local-llm-hub)
-- [GitHub: obsidian-local-llm-hub](https://github.com/takeshy/obsidian-local-llm-hub)
-- [Mural: Preise](https://mural.co/pricing)
-- [Mural-Hilfe](https://support.mural.co)

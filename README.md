@@ -1,38 +1,52 @@
-# Lokale KI für Webdesignerinnen: Der Test-Tresor
+# Lokale KI für Webdesignerinnen: Selbstlern-Tresor
 
-Ein Übungs-Tresor für **Obsidian** und **Jan**, mit dem du lokale KI im Alltag einer Webdesignerin ausprobierst: Mails beantworten, Protokolle schreiben, Angebote prüfen, Zahlen auswerten und Verträge verstehen. Das Sprachmodell läuft auf deinem eigenen Laptop. Notizen, Kundentexte und Entwürfe verlassen den Rechner nicht.
+Ein Übungs-Tresor, mit dem du dir lokale KI in deinem eigenen Tempo beibringst. Du arbeitest mit **Obsidian** und **Jan** an erfundenen Kundenunterlagen: Mails beantworten, Protokolle schreiben, Angebote prüfen, Zahlen auswerten und Verträge verstehen. Das Sprachmodell läuft auf deinem eigenen Laptop. Notizen, Kundentexte und Entwürfe verlassen den Rechner nicht.
 
-Der Tresor gehört zum Workshop „Lokale KI für Webdesignerinnen“ von [Fundament Studio](https://fundament-studio.de) (Sophie Ischenko). Er funktioniert aber genauso gut allein, in deinem eigenen Tempo.
+Du brauchst dafür keine Gruppe, keine Moderation und kein Vorwissen. Alle Anleitungen stehen im Tresor selbst, und jede Aufgabe sagt dir, was du tust, worauf du achtest und woran du erkennst, dass es geklappt hat.
 
-Alles darin ist **erfunden**: Firmen, Personen, Preise, Termine, Zugangsdaten und Adressen. Die Web-Adressen enden absichtlich auf `.example`, damit sie nirgends hinführen. Du kannst nichts kaputt machen und musst keine echten Kundendaten ins Modell geben, um zu üben.
+Alles im Tresor ist **erfunden**: Firmen, Personen, Preise, Termine, Zugangsdaten und Adressen. Die Web-Adressen enden absichtlich auf `.example`, damit sie nirgends hinführen. Du kannst nichts kaputt machen und musst keine echten Kundendaten ins Modell geben, um zu üben.
 
-Stand: Dezember 2026.
+Entstanden bei [Fundament Studio](https://fundament-studio.de) (Sophie Ischenko). Stand: Dezember 2026.
 
 ## Inhalt
 
-1. [Auf einen Blick](#auf-einen-blick)
-2. [Schnellstart](#schnellstart)
-3. [Die Idee: zwei Werkzeuge, dieselben Dateien](#die-idee-zwei-werkzeuge-dieselben-dateien)
-4. [Was im Repo liegt](#was-im-repo-liegt)
-5. [Der Tresor im Detail](#der-tresor-im-detail)
-6. [Die Aufgaben](#die-aufgaben)
-7. [Einrichtung](#einrichtung)
-8. [Der Ordner Jan-Dateien](#der-ordner-jan-dateien)
-9. [Bonus](#bonus)
-10. [Wenn du den Tresor in einem Workshop einsetzt](#wenn-du-den-tresor-in-einem-workshop-einsetzt)
-11. [Datenschutz und Grundregeln](#datenschutz-und-grundregeln)
-12. [Bekannte Grenzen](#bekannte-grenzen)
-13. [Häufige Fragen](#häufige-fragen)
-14. [Lizenz, Feedback, Kontakt](#lizenz-feedback-kontakt)
+1. [Was du lernst](#was-du-lernst)
+2. [Auf einen Blick](#auf-einen-blick)
+3. [Schnellstart](#schnellstart)
+4. [Dein Lernpfad](#dein-lernpfad)
+5. [Die Idee: zwei Werkzeuge, dieselben Dateien](#die-idee-zwei-werkzeuge-dieselben-dateien)
+6. [Was im Repo liegt](#was-im-repo-liegt)
+7. [Der Tresor im Detail](#der-tresor-im-detail)
+8. [Die Aufgaben](#die-aufgaben)
+9. [Einrichtung](#einrichtung)
+10. [Der Ordner Jan-Dateien](#der-ordner-jan-dateien)
+11. [Bonus](#bonus)
+12. [Datenschutz und Grundregeln](#datenschutz-und-grundregeln)
+13. [Bekannte Grenzen](#bekannte-grenzen)
+14. [Häufige Fragen](#häufige-fragen)
+15. [Lizenz, Feedback, Kontakt](#lizenz-feedback-kontakt)
+
+## Was du lernst
+
+Am Ende kannst du:
+
+- ein lokales Sprachmodell auf deinem Laptop einrichten und mit Obsidian verbinden,
+- einem Modell Dateien geben und Antworten bekommen, die eine Quelle nennen,
+- erkennen, wann ein Modell etwas erfindet, einen alten Stand nennt oder falsch rechnet,
+- Alltagsaufgaben einer Webdesignerin an das Modell abgeben: Kundenmails, Protokolle, Angebotsabgleich, Zeitauswertung, Vertragstexte,
+- eigene Befehle bauen, die dir Tipparbeit sparen,
+- entscheiden, welche Daten in ein Modell gehören und welche nicht.
+
+Das Leitmotiv der ganzen Übung: **Das Modell formuliert, du urteilst.** Jede Zahl, jeden Termin, jeden Namen und jede Zusage prüfst du gegen die Quelle.
 
 ## Auf einen Blick
 
 | Frage | Antwort |
 | --- | --- |
-| Worum geht es? | Mit einem lokalen Sprachmodell an erfundenen Kundenunterlagen üben und dabei lernen, jede Antwort gegen die Quelle zu prüfen |
+| Für wen? | Webdesignerinnen und alle, die lokale KI für Kundenarbeit ausprobieren wollen, ohne Daten aus der Hand zu geben |
 | Was brauche ich? | [Jan](https://jan.ai/download) mit dem Modell, das Jan beim ersten Start selbst vorschlägt, [Obsidian](https://obsidian.md/download) und das Plug-in **Local LLM Hub** |
 | Betriebssysteme | macOS und Windows. Für beide stehen die Terminal-Befehle in der Einrichtung |
-| Wie lange? | Etwa 30 bis 45 Minuten für die Einrichtung, vor allem wegen des Modell-Downloads. Danach dauert jede Aufgabe zwei bis zehn Minuten |
+| Wie lange? | Etwa 30 bis 45 Minuten für die Einrichtung, vor allem wegen des Modell-Downloads. Danach dauert jede Aufgabe zwei bis zehn Minuten. Du kannst auf mehrere Abende verteilen |
 | Vorwissen | Keines |
 | Sprache | Deutsch |
 | Kosten | Keine. Beide Programme und das Modell sind kostenlos |
@@ -43,9 +57,30 @@ Stand: Dezember 2026.
 1. Lade die Datei `KI-Workshop-Testtresor.zip` aus diesem Repo herunter und entpacke sie, zum Beispiel auf den Desktop. Du bekommst **einen Ordner** mit dem Namen `KI-Workshop-Testtresor`.
 2. Installiere **Jan**, starte es einmal und lass das vorgeschlagene Modell komplett herunterladen. Stelle eine Testfrage. Kommt eine Antwort, ist Jan bereit.
 3. Installiere **Obsidian**, wähle „Ordner als Tresor öffnen“ und suche genau den Ordner `KI-Workshop-Testtresor` aus.
-4. Öffne in Obsidian die Notiz **00 Start hier** und danach die **00 Stempelkarte**. Dort fängst du an.
+4. Öffne in Obsidian die Notiz **00 Start hier** und danach die **00 Stempelkarte**. Dort fängst du an und hakst ab, was du geschafft hast.
 
 Wenn du das Repo stattdessen klonst oder über „Code“ und „Download ZIP“ lädst, öffnest du den Unterordner `KI-Workshop-Testtresor` als Tresor, nicht das ganze Repo.
+
+## Dein Lernpfad
+
+Du musst nicht alles in einem Rutsch machen. Die Etappen bauen aufeinander auf, und nach jeder Etappe kannst du aufhören und später weitermachen.
+
+| Etappe | Aufgaben | Ziel | Das nimmst du mit |
+| --- | --- | --- | --- |
+| 1. Ankommen | Schnellstart oben, Notiz „00 Start hier“ | Jan und Obsidian laufen, der Tresor ist offen | Du kennst die Ordner und weißt, wo was liegt |
+| 2. Verbinden | 01 und 02 | Jan hat ein Projekt mit Dateien und Regeln, Obsidian spricht mit Jan | Du hast beide Werkzeuge zum Laufen gebracht |
+| 3. Prüfen lernen | 03, 04, 05, 06 | Du siehst, wo das Modell zuverlässig ist und wo nicht | Du verlangst Quellen, prüfst den Stand, merkst Erfundenes und rechnest nach |
+| 4. Arbeit abgeben | 07, 08, 09, 10 | Du lässt echte Alltagsaufgaben bearbeiten und beurteilst das Ergebnis | Du hast Vorlagen für Protokolle, Kundenmails, Angebotsabgleich und Vertragstexte |
+| 5. Eigenes bauen | 11 und Auswertung | Du planst eine Aufgabe aus deinem Alltag und legst einen eigenen Befehl an | Du weißt, wo Jan und wo Obsidian für dich besser passt |
+| 6. Weitergehen | Bonus | Du baust dir einen eigenen Vault | Ein Vault für dein echtes Studio |
+
+**Tipps fürs Alleinlernen:**
+
+- Mach die Aufgaben 03 bis 10 wirklich zweimal, auch wenn es zäh wird. Der Vergleich ist der Kern der Übung.
+- Prüfe jede Antwort gegen die Quelle, bevor du weitergehst. Die Falle in Aufgabe 04 findest du nur, wenn du nachschaust.
+- Trage deinen Eindruck sofort in die Auswertung ein, solange du die Antworten noch vor Augen hast.
+- Kommt eine Antwort auf Englisch oder wirkt sie schlecht, beginne einen neuen Chat. Das hilft öfter, als man denkt.
+- Wenn nur eines der beiden Werkzeuge läuft, mach die Aufgaben in diesem einen und hole das andere später nach.
 
 ## Die Idee: zwei Werkzeuge, dieselben Dateien
 
@@ -56,16 +91,14 @@ Du arbeitest mit zwei Programmen nebeneinander:
 
 Die Anleitung liest du immer in Obsidian. Die Aufgaben 03 bis 10 machst du mit demselben Auftrag in beiden Werkzeugen und trägst deinen Eindruck in die [Auswertung](KI-Workshop-Testtresor/Workshop/Aufgaben/Auswertung%20Jan%20gegen%20Obsidian.md) ein: Wo war das Ergebnis besser, wo schneller, wo lag das Modell grob daneben?
 
-Wer nur eines der beiden Werkzeuge zum Laufen bringt, macht die Aufgaben in diesem einen und holt das andere später nach. Der Ausweichplan steht in [Jan einrichten](KI-Workshop-Testtresor/Workshop/Einrichtung/Jan%20einrichten.md).
-
-Das Leitmotiv der ganzen Übung: **Das Modell formuliert, du urteilst.** Jede Zahl, jeden Termin, jeden Namen und jede Zusage prüfst du gegen die Quelle.
+Der Ausweichplan für den Fall, dass Jans Projekt nicht klappt, steht in [Jan einrichten](KI-Workshop-Testtresor/Workshop/Einrichtung/Jan%20einrichten.md).
 
 ## Was im Repo liegt
 
 ```
 local-ai-workshop/
 ├── README.md                          Diese Datei
-├── KI-Workshop-Testtresor.zip         Der Tresor als ZIP zum Verteilen
+├── KI-Workshop-Testtresor.zip         Der Tresor als ZIP zum Herunterladen
 └── KI-Workshop-Testtresor/            Der Tresor als Ordner (in Obsidian öffnen)
     ├── 00 Start hier.md               Einstieg
     ├── Workshop/                      Aufgaben, Einrichtung und Bonus
@@ -81,7 +114,7 @@ local-ai-workshop/
     └── .obsidian/                     Blendet Jan-Dateien in Obsidian aus
 ```
 
-Die ZIP-Datei enthält denselben Tresor und ist für alle gedacht, die kein Git benutzen.
+Der Ordner heißt `Workshop`, weil das Material aus einem Workshop entstanden ist. Du brauchst keinen Workshop, um damit zu lernen.
 
 ## Der Tresor im Detail
 
@@ -90,7 +123,7 @@ Der Tresor gehört zu **Studio Wiesenblick**, einer erfundenen Webdesign-Freelan
 | Ordner | Inhalt |
 | --- | --- |
 | `Workshop/` | Die Stempelkarte mit allen Aufgaben und der Auswertung, die Einrichtungsanleitungen und der Bonus |
-| `00 Posteingang/` | Acht verärgerte Kundennachrichten für das Rollenspiel |
+| `00 Posteingang/` | Acht verärgerte Kundennachrichten zum Üben von Antworten |
 | `10 Kunden/` | Drei Projekte mit Projektübersicht, Protokollen, Angebot, Zusagen, Zeiterfassung und Wunschliste (siehe unten) |
 | `30 Wissen/` | Eigene Notizen zu Hosting-Optionen und Barrierefreiheit sowie die Regeln „Was nicht ins Modell gehört“ |
 | `40 Journal/` | Wochenrückblicke vom 9. und vom 16. November 2026 |
@@ -127,7 +160,7 @@ Die [Stempelkarte](KI-Workshop-Testtresor/Workshop/Aufgaben/00%20Stempelkarte.md
 
 **Zwei Startpunkte:** Mit 01 richtest du Jan ein, mit 02 verbindest du Obsidian. Die Aufgaben 03 bis 10 machst du zweimal mit demselben Auftrag, in Obsidian mit `@`-Verweis auf die Notiz und in Jan mit Verweis auf den Dateinamen. Nur die Slash-Befehle in Aufgabe 11 gibt es allein in Obsidian.
 
-Am Ende der Stempelkarte stehen **drei Fragen zum Mitnehmen**: Wo hat das Modell etwas Gutes geliefert, das du selbst geprüft hast? Wo hat es etwas erfunden, und woran hast du es gemerkt? Bei welchen Aufgaben war Obsidian besser, bei welchen Jan?
+Am Ende der Stempelkarte stehen **drei Fragen zum Mitnehmen**, mit denen du dein Lernen zusammenfasst: Wo hat das Modell etwas Gutes geliefert, das du selbst geprüft hast? Wo hat es etwas erfunden, und woran hast du es gemerkt? Bei welchen Aufgaben war Obsidian besser, bei welchen Jan? Schreib die Antworten auf. Sie sind der Grundstock für deine eigenen Regeln im Alltag.
 
 ## Einrichtung
 
@@ -162,13 +195,13 @@ Sie liegen unter [`Workshop/Einrichtung/`](KI-Workshop-Testtresor/Workshop/Einri
 
 Bevor du das Plug-in verbindest, fragst du Jan direkt. Klappt das, ist die Verbindung später nur noch Eintragen.
 
-Mac:
+Mac (Terminal öffnen mit Cmd + Leertaste, dann „Terminal“ tippen):
 
 ```
 curl http://127.0.0.1:1337/v1/models
 ```
 
-Windows (PowerShell):
+Windows (PowerShell öffnen):
 
 ```
 Invoke-RestMethod -Uri http://127.0.0.1:1337/v1/models
@@ -234,26 +267,17 @@ Der Ordner `Jan-Dateien` enthält **dieselben 21 Notizen** wie die nummerierten 
 
 Inhaltlich sind es dieselben Notizen. Nur die Obsidian-Verweise (`[[...]]`) sind durch einfache Namen ersetzt, weil Jan sie nicht auflöst.
 
-**Wenn du eine Notiz im Tresor änderst, ändere die Kopie in `Jan-Dateien` mit.** Sonst arbeiten Obsidian und Jan mit verschiedenen Ständen. Danach ersetzt du auch die ZIP-Datei.
+**Wenn du selbst eine Notiz im Tresor änderst, ändere die Kopie in `Jan-Dateien` mit.** Sonst arbeiten Obsidian und Jan mit verschiedenen Ständen, und der Vergleich in der Auswertung stimmt nicht mehr.
 
 ## Bonus
 
-Im Ordner [`Workshop/Bonus/`](KI-Workshop-Testtresor/Workshop/Bonus/) liegen drei Extras für später:
+Im Ordner [`Workshop/Bonus/`](KI-Workshop-Testtresor/Workshop/Bonus/) liegen drei Extras für danach:
 
 | Datei | Inhalt |
 | --- | --- |
 | Anleitung Vault aufbauen | Schritt für Schritt zum eigenen Vault mit Ordnerstruktur, Vorlagen und Properties |
 | Bonus Vault Radar einrichten | Das zweite Plug-in **Local LLM Helper** (Autor manimohans) mit Jan als Server. Vault Radar fasst die zuletzt geänderten Notizen zusammen, jeweils mit Verweis auf die Quelle |
 | Abnahme pruefen und Regeln abgleichen | Das Modell wendet eine Checkliste auf einen Fall an und gleicht eine Zusage mit deinen Regeln ab. Du prüfst, was es nicht wissen kann |
-
-## Wenn du den Tresor in einem Workshop einsetzt
-
-Dieses Repo enthält den Tresor mit allen Aufgaben. Folien, Drehbuch und Boards gehören nicht dazu. Für die Durchführung hat sich dieser Ablauf bewährt:
-
-1. **Vorab verschicken:** das ZIP des Tresors und eine kurze Anleitung zu Jan und Obsidian. Bitte alle, vorher ihren Arbeitsspeicher nachzusehen, Jan mit dem vorgeschlagenen Modell zu laden und die Websuche auszuschalten.
-2. **Plug-in gemeinsam einrichten:** Local LLM Hub installiert ihr zusammen. Dann bleiben für jede Teilnehmerin nur noch Server einschalten, Adresse eintragen und der Terminal-Test.
-3. **Aufgaben live durchgehen:** Aufgabe 01 und 02 gemeinsam, danach die Aufgaben 03 bis 10 im Wechsel. Zeige bei jeder Aufgabe beide Werkzeuge und lass die Teilnehmerinnen ihren Eindruck in die Auswertung eintragen.
-4. **Probelauf:** Spiel vorher alles selbst durch, besonders die Verbindung von Jan und Local LLM Hub sowie die Aufgaben 01, 02, 04 und 08.
 
 ## Datenschutz und Grundregeln
 
@@ -265,7 +289,7 @@ Dieses Repo enthält den Tresor mit allen Aufgaben. Folien, Drehbuch und Boards 
 
 ## Bekannte Grenzen
 
-Die Namen von Menüs und Feldern können in deiner Version von Jan, Obsidian oder dem Plug-in anders lauten. Prüfe besonders diese Stellen:
+Die Namen von Menüs und Feldern können in deiner Version von Jan, Obsidian oder dem Plug-in anders lauten. Wenn eine Anleitung nicht genau zu dem passt, was du siehst, such die Funktion mit ähnlichem Namen. Diese Stellen sind besonders anfällig:
 
 | Was | Wo es auftaucht |
 | --- | --- |
@@ -285,6 +309,9 @@ Nein. Jan und Obsidian laufen auf deinem Rechner.
 
 **Muss ich beide Werkzeuge nutzen?**
 Nein. Wenn nur eines läuft, machst du die Aufgaben in diesem einen. Den Vergleich in der Auswertung holst du später nach.
+
+**Wie lange brauche ich insgesamt?**
+Plane die Einrichtung mit 30 bis 45 Minuten ein, dazu zwei bis zehn Minuten pro Aufgabe. Wenn du Aufgaben 03 bis 10 in beiden Werkzeugen machst, verdoppelt sich das. Verteile es ruhig auf mehrere Abende.
 
 **Warum steht im Plug-in „LM Studio“, obwohl ich Jan nutze?**
 Das Plug-in kennt Jan nicht namentlich. Die Option „LM Studio“ spricht mit OpenAI-kompatiblen Servern, und Jans Server ist einer.
